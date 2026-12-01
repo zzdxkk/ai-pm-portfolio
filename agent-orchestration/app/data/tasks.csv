@@ -1,0 +1,11 @@
+id,type,priority,channel,elapsed_hours,sla_hours,description
+T1,inquiry,high,站内询盘,2,4,采购商询问定制零部件交期与最小起订量
+T2,inquiry,high,邮件询盘,6,4,海外采购商索要样品目录与报价
+T3,content,med,产品详情页,10,24,新品上架前产品描述与素材整理
+T4,audit,high,内容合规,1,4,待发布宣传素材合规与事实一致性核查
+T5,data,low,周报汇总,80,72,本周询盘与转化数据汇总报表
+T6,content,low,资讯文章,30,72,行业资讯稿件配图与素材准备
+T7,inquiry,med,即时消息,20,24,采购商对比两家供应商方案后的跟进
+T8,audit,med,店铺评价,30,24,差评与售后内容复核
+T9,content,high,产品详情页,3,4,重点新品详情页文案产出
+T10,inquiry,low,展会线索,70,72,展会收集线索的首次触达与登记
